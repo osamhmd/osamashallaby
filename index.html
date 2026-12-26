@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osama Shallaby — Frontend Developer</title>
+  <meta name="description"
+    content="Osama Shallaby is a frontend developer building responsive, interactive web experiences with HTML, CSS, JavaScript and REST APIs. Browse seven published projects with live demos and source code.">
+  <meta name="theme-color" content="#0b0d10" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Osama Shallaby — Portfolio" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Osama Shallaby — Frontend Developer" />
+  <meta property="og:description"
+    content="Frontend portfolio featuring Contact Hub, What's For Dinner, Games Arena, DJI Mavic 4 Pro, Focus Room, SkyMotion and a Mercedes-Benz concept website." />
+  <meta property="og:image" content="assets/images/og-cover.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Osama Shallaby — Frontend Developer portfolio cover" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Osama Shallaby — Frontend Developer" />
+  <meta name="twitter:description"
+    content="Frontend portfolio with seven published projects, live demos and source code." />
+  <meta name="twitter:image" content="assets/images/og-cover.png" />
+  <meta name="author" content="Osama Shallaby" />
+
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23ff6b35'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-size='24' font-family='Arial' font-weight='700' fill='%230b0d10'%3EOS%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav-wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Osama Shallaby, back to top">
+        <span class="brand-mark" aria-hidden="true">OS</span>
+        <span>Osama Shallaby</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false"
+        aria-controls="navLinks">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#learning">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <p class="eyebrow mono"><span class="status-dot" aria-hidden="true"></span>Open to junior opportunities</p>
+          <h1 id="hero-title">
+            <span>Frontend</span>
+            <span class="accent">Developer</span>
+            <span class="outline">Portfolio</span>
+          </h1>
+          <p class="hero-copy">I'm Osama Shallaby. I build responsive and interactive web experiences using HTML, CSS
+            and JavaScript, with a focus on clean UI, useful features and continuous improvement.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects ↘</a>
+            <a href="https://github.com/osamhmd" target="_blank" rel="noopener noreferrer" class="btn btn-github">GitHub
+              ↗</a>
+            <a href="https://www.linkedin.com/in/osamashallaby" target="_blank" rel="noopener noreferrer"
+              class="btn btn-linkedin">LinkedIn ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal" aria-hidden="true">
+          <div class="floating-chip chip-1 mono">HTML • CSS • JS</div>
+          <div class="floating-chip chip-2 mono">API Integration</div>
+          <div class="code-card">
+            <div class="code-top">
+              <div class="dots"><span></span><span></span><span></span></div><span class="mono">portfolio.js</span>
+            </div>
+            <div class="code-body"><span class="k">const</span> developer = {
+              name: <span class="s">'Osama Shallaby'</span>,
+              role: <span class="s">'Frontend Developer'</span>,
+              skills: [
+              <span class="s">'HTML'</span>, <span class="s">'CSS'</span>, <span class="s">'JavaScript'</span>,
+              <span class="s">'Responsive Design'</span>, <span class="s">'APIs'</span>
+              ],
+              <span class="f">build</span>() {
+              <span class="k">return</span> <span class="s">'Useful web experiences'</span>;
+              }
+              };
+
+              <span class="c">// always learning, always shipping</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stack-strip" aria-hidden="true">
+      <div class="strip-track">
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span><span>REST
+          APIs</span><span>Git</span><span>GitHub</span>
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span><span>REST
+          APIs</span><span>Git</span><span>GitHub</span>
+      </div>
+    </div>
+
+    <section id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">01 / ABOUT</p>
+          <div>
+            <h2 class="section-title" id="about-title">Building skills by building real things.</h2>
+            <p class="section-sub">I focus on learning through practical projects, turning frontend concepts into
+              working interfaces rather than only studying theory.</p>
+          </div>
+        </div>
+        <div class="about-grid">
+          <div class="panel about-copy reveal">
+            <p>I'm <strong>Osama Shallaby</strong>, a frontend developer focused on modern, responsive and interactive
+              web interfaces.</p>
+            <p>My current stack is centered around <strong>HTML, CSS and JavaScript</strong>, with practical work in
+              responsive layouts, API integration, Git and GitHub.</p>
+            <p>I'm continuing to improve through hands-on projects and structured learning, with the goal of growing
+              into a strong junior developer role.</p>
+          </div>
+          <div class="panel fact-grid reveal">
+            <div class="fact"><strong>6</strong><span>Core skills I actively use</span></div>
+            <div class="fact"><strong>07</strong><span>Published web projects</span></div>
+            <div class="fact"><strong>2026</strong><span>Graduation year, Communications Engineering</span></div>
+            <div class="fact"><strong aria-hidden="true">∞</strong><span>Room to keep improving</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">02 / SKILLS</p>
+          <div>
+            <h2 class="section-title" id="skills-title">My current frontend toolkit.</h2>
+            <p class="section-sub">No arbitrary percentages, just the technologies I use in the projects below.</p>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-group reveal">
+            <h3>Front-End Development</h3>
+            <p>Structure, styling and layout of the interface.</p>
+            <ul class="chips">
+              <li class="chip">HTML5</li>
+              <li class="chip">CSS3</li>
+              <li class="chip">Flexbox &amp; Grid</li>
+              <li class="chip">Responsive Design</li>
+              <li class="chip">CSS Animations</li>
+            </ul>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Programming Languages</h3>
+            <p>DOM interaction, events and application logic.</p>
+            <ul class="chips">
+              <li class="chip">JavaScript (ES6+)</li>
+            </ul>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Frameworks &amp; Libraries</h3>
+            <p>Used to speed up UI work in selected projects.</p>
+            <ul class="chips">
+              <li class="chip">Bootstrap 5</li>
+              <li class="chip">SweetAlert2</li>
+            </ul>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Tools &amp; Data</h3>
+            <p>Workflow, publishing and working with data.</p>
+            <ul class="chips">
+              <li class="chip">Git</li>
+              <li class="chip">GitHub</li>
+              <li class="chip">GitHub Pages</li>
+              <li class="chip">REST APIs</li>
+              <li class="chip">LocalStorage</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">03 / PROJECTS</p>
+          <div>
+            <h2 class="section-title" id="projects-title">Selected projects that show how I build.</h2>
+            <p class="section-sub">Seven published projects covering contact management, interactive JavaScript, product
+              presentation, API-driven features, gaming UI and responsive web design. Open "Project details" on any card
+              for features and challenges.</p>
+          </div>
+        </div>
+
+       
+        <div class="projects">
+
+          <!-- 1. Contact Hub -->
+          <article class="project reveal" aria-labelledby="p-contacthub">
+            <div class="project-main">
+              <a class="shot" href="https://osamhmd.github.io/ContactHub/" target="_blank" rel="noopener noreferrer"
+                aria-label="Open Contact Hub live demo">
+                <div class="shot-frame"><img src="images/crudproject.png"
+                    alt="Contact Hub screenshot showing the contacts list with search, favorites and emergency contacts"
+                    width="1440" height="900" loading="lazy" decoding="async"
+                    onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"></div>
+              </a>
+              <div class="project-info">
+                <p class="project-kicker">Contact management · CRUD web app</p>
+                <h3 id="p-contacthub">Contact Hub</h3>
+                <p>A responsive contact management app with full CRUD operations, real-time search, form validation,
+                  favorites and emergency contact shortcuts. It supports profile image uploads and saves data in the
+                  browser with LocalStorage.</p>
+                <ul class="tags">
+                  <li class="tag">HTML5</li>
+                  <li class="tag">CSS3</li>
+                  <li class="tag">Bootstrap 5</li>
+                  <li class="tag">JavaScript ES6+</li>
+                  <li class="tag">LocalStorage</li>
+                  <li class="tag">SweetAlert2</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://osamhmd.github.io/Contact-Hub/" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary" aria-label="Contact Hub live demo (opens in a new tab)">Live Demo ↗</a>
+                  <a href="https://github.com/osamhmd/Contact-Hub" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-github" aria-label="Contact Hub GitHub repository (opens in a new tab)">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+            <details class="more">
+              <summary>Project details</summary>
+              <div class="more-grid">
+                <div>
+                  <h4>What it does</h4>
+                  <p>Lets a user add, view, edit and delete contacts in one organized, searchable list.</p>
+                </div>
+                <div>
+                  <h4>Main features</h4>
+                  <ul>
+                    <li>Full CRUD operations</li>
+                    <li>Real-time search</li>
+                    <li>Form validation</li>
+                    <li>Favorites and emergency shortcuts</li>
+                    <li>Profile image uploads</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Challenges addressed</h4>
+                  <p>Keeping data after a page reload without a backend (LocalStorage), validating input before saving,
+                    and finding contacts quickly as the list grows.</p>
+                </div>
+              </div>
+            </details>
+          </article>
+
+          <!-- 2. What's For Dinner -->
+          <article class="project reveal" aria-labelledby="p-dinner">
+            <div class="project-main">
+              <a class="shot" href="https://osamhmd.github.io/what-s-for-dinner/" target="_blank"
+                rel="noopener noreferrer" aria-label="Open What's For Dinner live demo">
+                <div class="shot-frame"><img src="images/whatisdinnerproject.png"
+                    alt="What's For Dinner screenshot showing a randomly generated recipe card" width="1440"
+                    height="900" loading="lazy" decoding="async"
+                    onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"></div>
+              </a>
+              <div class="project-info">
+                <p class="project-kicker">Interactive recipe discovery app</p>
+                <h3 id="p-dinner">What's For Dinner</h3>
+                <p>A lightweight dinner inspiration app that generates a random recipe on load or on demand, avoiding
+                  immediate repeats. Each recipe includes times, ingredients, step-by-step instructions, nutrition facts
+                  and chef's tips.</p>
+                <ul class="tags">
+                  <li class="tag">HTML5</li>
+                  <li class="tag">CSS3</li>
+                  <li class="tag">Bootstrap 5</li>
+                  <li class="tag">Vanilla JavaScript</li>
+                  <li class="tag">Responsive Design</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://osamhmd.github.io/what-s-for-dinner/" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary" aria-label="What's For Dinner live demo (opens in a new tab)">Live Demo
+                    ↗</a>
+                  <a href="https://github.com/osamhmd/what-s-for-dinner" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-github" aria-label="What's For Dinner GitHub repository (opens in a new tab)">GitHub
+                    ↗</a>
+                </div>
+              </div>
+            </div>
+            <details class="more">
+              <summary>Project details</summary>
+              <div class="more-grid">
+                <div>
+                  <h4>What it does</h4>
+                  <p>Answers "what should I cook tonight?" by showing a random recipe, with another one available on
+                    demand.</p>
+                </div>
+                <div>
+                  <h4>Main features</h4>
+                  <ul>
+                    <li>Random recipe on load or on demand</li>
+                    <li>No immediate repeats</li>
+                    <li>Prep and cook times</li>
+                    <li>Ingredients and step-by-step instructions</li>
+                    <li>Nutrition facts and chef's tips</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Challenges addressed</h4>
+                  <p>Avoiding repeated suggestions and presenting a lot of recipe information clearly on both desktop
+                    and mobile.</p>
+                </div>
+              </div>
+            </details>
+          </article>
+
+          <!-- 3. Games Arena -->
+          <article class="project reveal" aria-labelledby="p-games">
+            <div class="project-main">
+              <a class="shot" href="https://osamhmd.github.io/Games-Arena/" target="_blank" rel="noopener noreferrer"
+                aria-label="Open Games Arena live demo">
+                <div class="shot-frame"><img src="images/gamesarenaproject.png"
+                    alt="Games Arena screenshot showing the dark neon gaming landing page" width="1440" height="900"
+                    loading="lazy" decoding="async"
+                    onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"></div>
+              </a>
+              <div class="project-info">
+                <p class="project-kicker">Gaming web interface</p>
+                <h3 id="p-games">Games Arena</h3>
+                <p>A responsive gaming platform interface with a dark neon-inspired design, interactive game showcases,
+                  a Bootstrap carousel, team and sponsor sections, and a contact form layout.</p>
+                <ul class="tags">
+                  <li class="tag">HTML5</li>
+                  <li class="tag">CSS3</li>
+                  <li class="tag">Bootstrap 5</li>
+                  <li class="tag">JavaScript ES6</li>
+                  <li class="tag">Responsive Design</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://osamhmd.github.io/Games-Arena/" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary" aria-label="Games Arena live demo (opens in a new tab)">Live Demo ↗</a>
+                  <a href="https://github.com/osamhmd/Games-Arena" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-github" aria-label="Games Arena GitHub repository (opens in a new tab)">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+            <details class="more">
+              <summary>Project details</summary>
+              <div class="more-grid">
+                <div>
+                  <h4>What it does</h4>
+                  <p>Presents a gaming platform with games, esports tournaments and a community-focused layout.</p>
+                </div>
+                <div>
+                  <h4>Main features</h4>
+                  <ul>
+                    <li>Dark neon-inspired design</li>
+                    <li>Interactive game showcases</li>
+                    <li>Bootstrap carousel</li>
+                    <li>Team and sponsor sections</li>
+                    <li>Contact form layout</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Challenges addressed</h4>
+                  <p>Keeping a dark, high-contrast visual style readable and consistent across screen sizes.</p>
+                </div>
+              </div>
+            </details>
+          </article>
+
+          <!-- 4. DJI Mavic 4 Pro -->
+          <article class="project reveal" aria-labelledby="p-dji">
+            <div class="project-main">
+              <a class="shot" href="https://osamhmd.github.io/DJI-Mavic-4-Pro/" target="_blank"
+                rel="noopener noreferrer" aria-label="Open DJI Mavic 4 Pro live demo">
+                <div class="shot-frame"><img src="images/dji-mavic-4-pro.png"
+                    alt="DJI Mavic 4 Pro landing page screenshot with the drone hero section" width="1440" height="900"
+                    loading="lazy" decoding="async"
+                    onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"></div>
+              </a>
+              <div class="project-info">
+                <p class="project-kicker">Product showcase</p>
+                <h3 id="p-dji">DJI Mavic 4 Pro</h3>
+                <p>A drone product landing page built with HTML and CSS, featuring a product-focused hero, key feature
+                  highlights, customer reviews and accessory recommendations.</p>
+                <ul class="tags">
+                  <li class="tag">HTML</li>
+                  <li class="tag">CSS</li>
+                  <li class="tag">Product UI</li>
+                  <li class="tag">Landing Page</li>
+                </ul>
+                <p class="project-note">Independent frontend concept, not affiliated with DJI.</p>
+                <div class="project-links">
+                  <a href="https://osamhmd.github.io/DJI-Mavic-4-Pro/" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary" aria-label="DJI Mavic 4 Pro live demo (opens in a new tab)">Live Demo ↗</a>
+                  <a href="https://github.com/osamhmd/DJI-Mavic-4-Pro" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-github" aria-label="DJI Mavic 4 Pro GitHub repository (opens in a new tab)">GitHub
+                    ↗</a>
+                </div>
+              </div>
+            </div>
+            <details class="more">
+              <summary>Project details</summary>
+              <div class="more-grid">
+                <div>
+                  <h4>What it does</h4>
+                  <p>Presents a drone product the way a real product landing page would, from hero to accessories.</p>
+                </div>
+                <div>
+                  <h4>Main features</h4>
+                  <ul>
+                    <li>Product-focused hero</li>
+                    <li>Key feature highlights</li>
+                    <li>Customer reviews</li>
+                    <li>Accessory recommendations</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Challenges addressed</h4>
+                  <p>Building a clear visual hierarchy for a product page using only HTML and CSS.</p>
+                </div>
+              </div>
+            </details>
+          </article>
+
+          <!-- 5. Focus Room -->
+          <article class="project reveal" aria-labelledby="p-focus">
+            <div class="project-main">
+              <a class="shot" href="https://osamhmd.github.io/focus-room/" target="_blank" rel="noopener noreferrer"
+                aria-label="Open Focus Room live demo">
+                <div class="shot-frame"><img src="images/focus-room.png"
+                    alt="Focus Room screenshot showing the minimal focus timer interface" width="1440" height="900"
+                    loading="lazy" decoding="async"
+                    onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"></div>
+              </a>
+              <div class="project-info">
+                <p class="project-kicker">Interactive web app · focus timer</p>
+                <h3 id="p-focus">Focus Room</h3>
+                <p>A minimal focus timer designed for distraction-free work, with focus and break modes, fullscreen
+                  support, session tracking, theme controls and customizable timer settings.</p>
+                <ul class="tags">
+                  <li class="tag">HTML</li>
+                  <li class="tag">CSS</li>
+                  <li class="tag">JavaScript</li>
+                  <li class="tag">LocalStorage</li>
+                  <li class="tag">Responsive Design</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://osamhmd.github.io/focus-room/" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary" aria-label="Focus Room live demo (opens in a new tab)">Live Demo ↗</a>
+                  <a href="https://github.com/osamhmd/focus-room" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-github" aria-label="Focus Room GitHub repository (opens in a new tab)">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+            <details class="more">
+              <summary>Project details</summary>
+              <div class="more-grid">
+                <div>
+                  <h4>What it does</h4>
+                  <p>Helps people work in focused sessions with a simple timer that stays out of the way.</p>
+                </div>
+                <div>
+                  <h4>Main features</h4>
+                  <ul>
+                    <li>Focus and break modes</li>
+                    <li>Fullscreen support</li>
+                    <li>Session tracking</li>
+                    <li>Theme controls</li>
+                    <li>Customizable timer settings</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Challenges addressed</h4>
+                  <p>Keeping the interface minimal and distraction-free while still offering useful settings, and
+                    remembering preferences with LocalStorage.</p>
+                </div>
+              </div>
+            </details>
+          </article>
+
+          <!-- 6. SkyMotion -->
+          <article class="project reveal" aria-labelledby="p-sky">
+            <div class="project-main">
+              <a class="shot" href="https://osamhmd.github.io/SkyMotion/" target="_blank" rel="noopener noreferrer"
+                aria-label="Open SkyMotion live demo">
+                <div class="shot-frame"><img src="images/skymotion.png"
+                    alt="SkyMotion screenshot showing weather data and forecast for a searched city" width="1440"
+                    height="900" loading="lazy" decoding="async"
+                    onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"></div>
+              </a>
+              <div class="project-info">
+                <p class="project-kicker">Featured project · JavaScript + API</p>
+                <h3 id="p-sky">SkyMotion</h3>
+                <p>A responsive weather web app with city search, weather data, Arabic/English support, dark mode,
+                  forecast information and dynamic weather visuals.</p>
+                <ul class="tags">
+                  <li class="tag">HTML</li>
+                  <li class="tag">CSS</li>
+                  <li class="tag">JavaScript</li>
+                  <li class="tag">Weather API</li>
+                  <li class="tag">Responsive UI</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://osamhmd.github.io/SkyMotion/" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary" aria-label="SkyMotion live demo (opens in a new tab)">Live Demo ↗</a>
+                  <a href="https://github.com/osamhmd/SkyMotion" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-github" aria-label="SkyMotion GitHub repository (opens in a new tab)">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+            <details class="more">
+              <summary>Project details</summary>
+              <div class="more-grid">
+                <div>
+                  <h4>What it does</h4>
+                  <p>Shows current weather and forecast information for any city the user searches for.</p>
+                </div>
+                <div>
+                  <h4>Main features</h4>
+                  <ul>
+                    <li>City search</li>
+                    <li>Forecast information</li>
+                    <li>Arabic and English support</li>
+                    <li>Dark mode</li>
+                    <li>Dynamic weather visuals</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Challenges addressed</h4>
+                  <p>Fetching external weather data and turning it into a clear interface, while supporting two
+                    languages and themes.</p>
+                </div>
+              </div>
+            </details>
+          </article>
+
+          <!-- 7. Mercedes-Benz Concept -->
+          <article class="project reveal" aria-labelledby="p-mb">
+            <div class="project-main">
+              <a class="shot" href="https://osamhmd.github.io/mercedes/" target="_blank" rel="noopener noreferrer"
+                aria-label="Open Mercedes-Benz concept live demo">
+                <div class="shot-frame"><img src="images/mercedes-concept.png"
+                    alt="Mercedes-Benz concept website screenshot showing the hero and model sections" width="1440"
+                    height="900" loading="lazy" decoding="async"
+                    onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"></div>
+              </a>
+              <div class="project-info">
+                <p class="project-kicker">Responsive concept website</p>
+                <h3 id="p-mb">Mercedes-Benz Concept</h3>
+                <p>A responsive Mercedes-Benz concept website featuring vehicle collections, interactive sections,
+                  mobile navigation and modern UI effects.</p>
+                <ul class="tags">
+                  <li class="tag">HTML</li>
+                  <li class="tag">CSS</li>
+                  <li class="tag">JavaScript</li>
+                  <li class="tag">Responsive Design</li>
+                </ul>
+                <p class="project-note">Unofficial educational concept project, not affiliated with Mercedes-Benz.</p>
+                <div class="project-links">
+                  <a href="https://osamhmd.github.io/mercedes/" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary" aria-label="Mercedes-Benz concept live demo (opens in a new tab)">Live Demo
+                    ↗</a>
+                  <a href="https://github.com/osamhmd/mercedes" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-github"
+                    aria-label="Mercedes-Benz concept GitHub repository (opens in a new tab)">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+            <details class="more">
+              <summary>Project details</summary>
+              <div class="more-grid">
+                <div>
+                  <h4>What it does</h4>
+                  <p>Demonstrates how a car brand website could be laid out, from hero to vehicle collection.</p>
+                </div>
+                <div>
+                  <h4>Main features</h4>
+                  <ul>
+                    <li>Vehicle collection layout</li>
+                    <li>Interactive sections</li>
+                    <li>Mobile navigation</li>
+                    <li>Modern UI and hover effects</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Challenges addressed</h4>
+                  <p>Keeping a content-rich brand layout clean and usable from desktop down to mobile navigation.</p>
+                </div>
+              </div>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="learning" aria-labelledby="learning-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">04 / EDUCATION</p>
+          <div>
+            <h2 class="section-title" id="learning-title">Education &amp; continuous learning.</h2>
+            <p class="section-sub">My formal engineering education, followed by the self-directed frontend learning I do
+              alongside it.</p>
+          </div>
+        </div>
+
+        <h3 class="subhead reveal">Formal education</h3>
+        <div class="edu-grid">
+          <article class="learn-card edu-card reveal">
+            <p class="year">GRADUATION YEAR 2026</p>
+            <div>
+              <h4>Communications Engineering – Computers Section</h4>
+              <p class="edu-meta">Higher Institute of Engineering and Technology in Mansoura</p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subhead reveal">Learning &amp; training</h3>
+        <div class="learning-grid">
+          <article class="learn-card reveal">
+            <p class="year">2026 — PRESENT</p>
+            <h4>Frontend Web Development</h4>
+            <p>Self-paced learning focused on HTML, CSS and JavaScript fundamentals.</p>
+          </article>
+          <article class="learn-card reveal">
+            <p class="year">2026 — PRESENT</p>
+            <h4>Frontend Development Track</h4>
+            <p>Online learning with focus on responsive design, JavaScript, Git and GitHub.</p>
+          </article>
+          <article class="learn-card reveal">
+            <p class="year">ONGOING</p>
+            <h4>Practical Web Development</h4>
+            <p>Building real projects to strengthen problem solving, UI implementation and API usage.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div>
+            <p class="section-num" style="margin-bottom:20px">05 / CONTACT</p>
+            <h2 id="contact-title">Have an opportunity in mind?</h2>
+            <p>I'm open to junior frontend opportunities, internships and collaborative projects. Email me at <a
+                href="mailto:osaamashallaby@gmail.com">osaamashallaby@gmail.com</a>.</p>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:osaamashallaby@gmail.com" class="btn btn-mail"
+              aria-label="Send an email to osaamashallaby@gmail.com">Email me ↗</a>
+            <a href="https://www.linkedin.com/in/osamashallaby" target="_blank" rel="noopener noreferrer"
+              class="btn btn-linkedin">LinkedIn ↗</a>
+            <a href="https://github.com/osamhmd" target="_blank" rel="noopener noreferrer" class="btn btn-github">GitHub
+              ↗</a>
+            <a href="https://wa.me/201068641075" target="_blank" rel="noopener noreferrer"
+              class="btn btn-whatsapp">WhatsApp ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Osama Shallaby</span>
+      <span class="mono">Designed &amp; built for the web.</span>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+
+</html>
